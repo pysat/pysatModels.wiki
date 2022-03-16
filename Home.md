@@ -1,3 +1,3 @@
 Welcome to the pysatModels wiki!
 
-- Release Notes
+- [Release Drafts](https://github.com/pysat/pysatModels/wiki/Release-Drafts)
